@@ -1,0 +1,33 @@
+2026-11-11 00:18:13,141 | INFO | mlflow_tracking.selection | Starting best model selection.
+2026-11-11 00:18:15,371 | INFO | mlflow_tracking.selection | Experiment found: Breast-Cancer-Experiment (ID: 1)
+2026-11-11 00:18:17,061 | INFO | mlflow_tracking.selection | Best model selected. Run ID: b784955b84754114bc274e1c6e03f19d
+2026-11-11 00:18:17,061 | INFO | mlflow_tracking.selection | Model ID: m-d8a789a301624ac4bbd208b1cec23a0a
+2026-11-11 00:18:17,062 | INFO | mlflow_tracking.selection | Best F1-score: 0.9762
+2026-11-11 00:18:17,064 | INFO | mlflow_tracking.selection | Starting best model evaluation.
+2026-11-11 00:18:17,165 | INFO | mlflow_tracking.selection | Evaluation completed. Metrics: {'accuracy': 0.9824561403508771, 'precision': 0.9761904761904762, 'recall': 0.9761904761904762, 'f1_score': 0.9761904761904762}
+2026-11-11 00:20:23,333 | INFO | __main__ | MLflow tracking application started.
+2026-11-11 00:20:23,334 | INFO | mlflow_tracking.selection | Starting best model selection.
+2026-11-11 00:20:25,392 | INFO | mlflow_tracking.selection | Experiment found: Breast-Cancer-Experiment (ID: 1)
+2026-11-11 00:20:27,291 | INFO | mlflow_tracking.selection | Best model selected. Run ID: b784955b84754114bc274e1c6e03f19d
+2026-11-11 00:20:27,292 | INFO | mlflow_tracking.selection | Model ID: m-d8a789a301624ac4bbd208b1cec23a0a
+2026-11-11 00:20:27,292 | INFO | mlflow_tracking.selection | Best F1-score: 0.9762
+2026-11-11 00:20:27,293 | INFO | __main__ | Evaluating selected model. Run ID: b784955b84754114bc274e1c6e03f19d
+2026-11-11 00:20:27,294 | INFO | mlflow_tracking.selection | Starting best model evaluation.
+2026-11-11 00:20:27,415 | INFO | mlflow_tracking.selection | Evaluation completed. Metrics: {'accuracy': 0.9824561403508771, 'precision': 0.9761904761904762, 'recall': 0.9761904761904762, 'f1_score': 0.9761904761904762}
+2026-11-11 00:20:27,417 | INFO | __main__ | Application completed successfully.
+2026-11-11 00:21:42,849 | INFO | main | MLflow tracking application started.
+2026-11-11 00:21:42,850 | ERROR | main | Application failed due to an unexpected error.
+Traceback (most recent call last):
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\04-Experiment-Tracking-with-MLflow\main.py", line 17, in main
+    best_model, best_run_id = select_best_model()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\04-Experiment-Tracking-with-MLflow\tests\test_main.py", line 7, in mock_select_best_model
+    raise RuntimeError("Test error")
+RuntimeError: Test error
+2026-11-11 00:21:42,869 | INFO | mlflow_tracking.selection | Starting best model evaluation.
+2026-11-11 00:21:42,879 | INFO | mlflow_tracking.selection | Evaluation completed. Metrics: {'accuracy': 1.0, 'precision': 1.0, 'recall': 1.0, 'f1_score': 1.0}
+2026-11-16 00:20:03,378 | INFO | mlflow_tracking.selection | Starting best model selection.
+2026-11-16 00:20:06,228 | INFO | mlflow_tracking.selection | Experiment found: Breast-Cancer-Experiment (ID: 1)
+2026-11-16 00:20:09,185 | INFO | mlflow_tracking.selection | Best model selected. Run ID: b784955b84754114bc274e1c6e03f19d
+2026-11-16 00:20:09,186 | INFO | mlflow_tracking.selection | Model ID: m-d8a789a301624ac4bbd208b1cec23a0a
+2026-11-16 00:20:09,186 | INFO | mlflow_tracking.selection | Best F1-score: 0.9762

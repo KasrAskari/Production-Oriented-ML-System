@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: mlflow-experiment-tracking
+Version: 0.1.0
+Summary: An ML experiment tracking project using MLflow
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scikit-learn
+Requires-Dist: mlflow
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
