@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/model_serving/__init__.py
+src/model_serving/model_loader.py
+src/model_serving/prediction_service.py
+src/model_serving/schemas.py
+src/model_serving_api.egg-info/PKG-INFO
+src/model_serving_api.egg-info/SOURCES.txt
+src/model_serving_api.egg-info/dependency_links.txt
+src/model_serving_api.egg-info/requires.txt
+src/model_serving_api.egg-info/top_level.txt

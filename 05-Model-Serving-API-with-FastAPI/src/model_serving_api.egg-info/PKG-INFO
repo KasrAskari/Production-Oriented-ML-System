@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: model-serving-api
+Version: 0.1.0
+Summary: A machine learning model serving API using FastAPI
+Requires-Python: >=3.10
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: scikit-learn
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: joblib
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: httpx; extra == "dev"

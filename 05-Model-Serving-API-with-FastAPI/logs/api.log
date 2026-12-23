@@ -1,0 +1,169 @@
+2026-11-17 00:45:10,244 | INFO | model_serving | GET /health | Status: 200 | Duration: 0.4151 seconds
+2026-11-17 00:45:25,375 | INFO | model_serving | GET /docs | Status: 200 | Duration: 0.0007 seconds
+2026-11-17 00:45:25,781 | INFO | model_serving | GET /openapi.json | Status: 200 | Duration: 0.0199 seconds
+2026-11-18 00:02:38,537 | INFO | model_serving | GET /health | Status: 200 | Duration: 0.9002 seconds
+2026-11-18 00:02:38,612 | INFO | model_serving | Prediction request received
+2026-11-18 00:02:38,722 | INFO | model_serving | Prediction completed | Class: Malignant
+2026-11-18 00:02:38,724 | INFO | model_serving | POST /predict | Status: 200 | Duration: 0.1148 seconds
+2026-11-18 00:02:38,744 | INFO | model_serving | Prediction request received
+2026-11-18 00:02:38,747 | WARNING | model_serving | Invalid prediction input: Invalid features. Missing: ['area error', 'compactness error', 'concave points error', 'concavity error', 'fractal dimension error', 'mean area', 'mean compactness', 'mean concave points', 'mean concavity', 'mean fractal dimension', 'mean perimeter', 'mean smoothness', 'mean symmetry', 'mean texture', 'perimeter error', 'radius error', 'smoothness error', 'symmetry error', 'texture error', 'worst area', 'worst compactness', 'worst concave points', 'worst concavity', 'worst fractal dimension', 'worst perimeter', 'worst radius', 'worst smoothness', 'worst symmetry', 'worst texture']. Extra: [].
+2026-11-18 00:02:38,748 | INFO | model_serving | POST /predict | Status: 422 | Duration: 0.0061 seconds
+2026-11-18 00:02:38,776 | INFO | model_serving | Prediction request received
+2026-11-18 00:02:38,777 | WARNING | model_serving | Invalid prediction input: Invalid features. Missing: []. Extra: ['unknown feature'].
+2026-11-18 00:02:38,778 | INFO | model_serving | POST /predict | Status: 422 | Duration: 0.0037 seconds
+2026-11-18 00:02:38,792 | WARNING | model_serving | Request validation failed: POST /predict | Errors: [{'type': 'float_parsing', 'loc': ('body', 'features', 'mean radius'), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'invalid'}]
+2026-11-18 00:02:38,793 | INFO | model_serving | POST /predict | Status: 422 | Duration: 0.0027 seconds
+2026-11-18 00:02:38,822 | INFO | model_serving | Prediction request received
+2026-11-18 00:02:38,823 | INFO | model_serving | POST /predict | Status: 500 | Duration: 0.0037 seconds
+2026-11-18 00:02:38,825 | ERROR | model_serving | Unexpected error: POST /predict
+Traceback (most recent call last):
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\05-Model-Serving-API-with-FastAPI\main.py", line 30, in log_requests
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\05-Model-Serving-API-with-FastAPI\main.py", line 128, in make_prediction
+    result = predict(request.features)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\05-Model-Serving-API-with-FastAPI\tests\test_api.py", line 95, in mock_predict
+    raise RuntimeError("Simulated prediction failure")
+RuntimeError: Simulated prediction failure
+2026-11-18 00:02:38,963 | INFO | model_serving | GET /not-found | Status: 404 | Duration: 0.0007 seconds
+2026-11-18 00:05:37,818 | INFO | model_serving | GET /health | Status: 200 | Duration: 0.2534 seconds
+2026-11-18 00:05:37,872 | INFO | model_serving | Prediction request received
+2026-11-18 00:05:37,989 | INFO | model_serving | Prediction completed | Class: Malignant
+2026-11-18 00:05:37,992 | INFO | model_serving | POST /predict | Status: 200 | Duration: 0.1226 seconds
+2026-11-18 00:05:38,011 | INFO | model_serving | Prediction request received
+2026-11-18 00:05:38,014 | WARNING | model_serving | Invalid prediction input: Invalid features. Missing: ['area error', 'compactness error', 'concave points error', 'concavity error', 'fractal dimension error', 'mean area', 'mean compactness', 'mean concave points', 'mean concavity', 'mean fractal dimension', 'mean perimeter', 'mean smoothness', 'mean symmetry', 'mean texture', 'perimeter error', 'radius error', 'smoothness error', 'symmetry error', 'texture error', 'worst area', 'worst compactness', 'worst concave points', 'worst concavity', 'worst fractal dimension', 'worst perimeter', 'worst radius', 'worst smoothness', 'worst symmetry', 'worst texture']. Extra: [].
+2026-11-18 00:05:38,017 | INFO | model_serving | POST /predict | Status: 422 | Duration: 0.0089 seconds
+2026-11-18 00:05:38,045 | INFO | model_serving | Prediction request received
+2026-11-18 00:05:38,046 | WARNING | model_serving | Invalid prediction input: Invalid features. Missing: []. Extra: ['unknown feature'].
+2026-11-18 00:05:38,047 | INFO | model_serving | POST /predict | Status: 422 | Duration: 0.0036 seconds
+2026-11-18 00:05:38,062 | WARNING | model_serving | Request validation failed: POST /predict | Errors: [{'type': 'float_parsing', 'loc': ('body', 'features', 'mean radius'), 'msg': 'Input should be a valid number, unable to parse string as a number', 'input': 'invalid'}]
+2026-11-18 00:05:38,063 | INFO | model_serving | POST /predict | Status: 422 | Duration: 0.0032 seconds
+2026-11-18 00:05:38,095 | INFO | model_serving | Prediction request received
+2026-11-18 00:05:38,096 | INFO | model_serving | POST /predict | Status: 500 | Duration: 0.0035 seconds
+2026-11-18 00:05:38,097 | ERROR | model_serving | Unexpected error: POST /predict
+Traceback (most recent call last):
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\05-Model-Serving-API-with-FastAPI\main.py", line 30, in log_requests
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\ai-engineering\myaivenv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\05-Model-Serving-API-with-FastAPI\main.py", line 128, in make_prediction
+    result = predict(request.features)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\05-Model-Serving-API-with-FastAPI\tests\test_api.py", line 95, in mock_predict
+    raise RuntimeError("Simulated prediction failure")
+RuntimeError: Simulated prediction failure
+2026-11-18 00:05:38,124 | INFO | model_serving | GET /not-found | Status: 404 | Duration: 0.0005 seconds
