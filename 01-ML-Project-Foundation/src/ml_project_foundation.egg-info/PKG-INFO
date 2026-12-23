@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: ml-project-foundation
+Version: 0.1.0
+Summary: A structured machine learning project
+Requires-Python: >=3.10
+Requires-Dist: scikit-learn
+Requires-Dist: joblib
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

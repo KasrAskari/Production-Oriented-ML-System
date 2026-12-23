@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/ml_project/__init__.py
+src/ml_project/data.py
+src/ml_project/model.py
+src/ml_project/train.py
+src/ml_project_foundation.egg-info/PKG-INFO
+src/ml_project_foundation.egg-info/SOURCES.txt
+src/ml_project_foundation.egg-info/dependency_links.txt
+src/ml_project_foundation.egg-info/requires.txt
+src/ml_project_foundation.egg-info/top_level.txt
+tests/test_data.py
+tests/test_model.py
