@@ -1,0 +1,60 @@
+2026-11-09 00:12:51,727 | INFO | ml_training_pipeline | Starting ML Training Pipeline.
+2026-11-09 00:12:51,729 | INFO | ml_training_pipeline | Loading dataset...
+2026-11-09 00:12:51,750 | INFO | ml_training_pipeline | Dataset loaded: 569 samples, 30 features.
+2026-11-09 00:12:51,750 | INFO | ml_training_pipeline | Splitting dataset...
+2026-11-09 00:12:51,755 | INFO | ml_training_pipeline | Training samples: 455
+2026-11-09 00:12:51,755 | INFO | ml_training_pipeline | Testing samples: 114
+2026-11-09 00:12:51,756 | INFO | ml_training_pipeline | Scaling features...
+2026-11-09 00:12:51,763 | INFO | ml_training_pipeline | Creating and training model...
+2026-11-09 00:12:51,782 | INFO | ml_training_pipeline | Evaluating model...
+2026-11-09 00:12:51,813 | INFO | ml_training_pipeline | accuracy: 0.9825
+2026-11-09 00:12:51,813 | INFO | ml_training_pipeline | precision: 0.9762
+2026-11-09 00:12:51,813 | INFO | ml_training_pipeline | recall: 0.9762
+2026-11-09 00:12:51,813 | INFO | ml_training_pipeline | f1_score: 0.9762
+2026-11-09 00:12:51,813 | INFO | ml_training_pipeline | Confusion Matrix:
+[[41  1]
+ [ 1 71]]
+2026-11-09 00:12:51,816 | INFO | ml_training_pipeline | Saving model and scaler...
+2026-11-09 00:12:51,822 | INFO | ml_training_pipeline | Model saved to: C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\03-ML-Training-Pipeline\artifacts\model.joblib
+2026-11-09 00:12:51,823 | INFO | ml_training_pipeline | Scaler saved to: C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\03-ML-Training-Pipeline\artifacts\scaler.joblib
+2026-11-09 00:12:51,823 | INFO | ml_training_pipeline | ML Training Pipeline completed successfully.
+2026-11-09 00:13:06,372 | INFO | ml_training_pipeline | Starting ML Training Pipeline.
+2026-11-09 00:13:06,373 | INFO | ml_training_pipeline | Loading dataset...
+2026-11-09 00:13:06,388 | INFO | ml_training_pipeline | Dataset loaded: 569 samples, 30 features.
+2026-11-09 00:13:06,388 | INFO | ml_training_pipeline | Splitting dataset...
+2026-11-09 00:13:06,455 | INFO | ml_training_pipeline | Training samples: 455
+2026-11-09 00:13:06,456 | INFO | ml_training_pipeline | Testing samples: 114
+2026-11-09 00:13:06,456 | INFO | ml_training_pipeline | Scaling features...
+2026-11-09 00:13:06,461 | INFO | ml_training_pipeline | Creating and training model...
+2026-11-09 00:13:06,474 | INFO | ml_training_pipeline | Evaluating model...
+2026-11-09 00:13:06,489 | INFO | ml_training_pipeline | accuracy: 0.9825
+2026-11-09 00:13:06,490 | INFO | ml_training_pipeline | precision: 0.9762
+2026-11-09 00:13:06,490 | INFO | ml_training_pipeline | recall: 0.9762
+2026-11-09 00:13:06,490 | INFO | ml_training_pipeline | f1_score: 0.9762
+2026-11-09 00:13:06,490 | INFO | ml_training_pipeline | Confusion Matrix:
+[[41  1]
+ [ 1 71]]
+2026-11-09 00:13:06,491 | INFO | ml_training_pipeline | Saving model and scaler...
+2026-11-09 00:13:06,496 | INFO | ml_training_pipeline | Model saved to: C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\03-ML-Training-Pipeline\artifacts\model.joblib
+2026-11-09 00:13:06,496 | INFO | ml_training_pipeline | Scaler saved to: C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\03-ML-Training-Pipeline\artifacts\scaler.joblib
+2026-11-09 00:13:06,496 | INFO | ml_training_pipeline | ML Training Pipeline completed successfully.
+2026-11-09 00:23:23,589 | INFO | ml_training_pipeline | Starting ML Training Pipeline.
+2026-11-09 00:23:23,590 | INFO | ml_training_pipeline | Loading dataset...
+2026-11-09 00:23:23,602 | INFO | ml_training_pipeline | Dataset loaded: 569 samples, 30 features.
+2026-11-09 00:23:23,602 | INFO | ml_training_pipeline | Splitting dataset...
+2026-11-09 00:23:23,605 | INFO | ml_training_pipeline | Training samples: 455
+2026-11-09 00:23:23,605 | INFO | ml_training_pipeline | Testing samples: 114
+2026-11-09 00:23:23,606 | INFO | ml_training_pipeline | Scaling features...
+2026-11-09 00:23:23,610 | INFO | ml_training_pipeline | Creating and training model...
+2026-11-09 00:23:23,623 | INFO | ml_training_pipeline | Evaluating model...
+2026-11-09 00:23:23,637 | INFO | ml_training_pipeline | accuracy: 0.9825
+2026-11-09 00:23:23,637 | INFO | ml_training_pipeline | precision: 0.9762
+2026-11-09 00:23:23,637 | INFO | ml_training_pipeline | recall: 0.9762
+2026-11-09 00:23:23,637 | INFO | ml_training_pipeline | f1_score: 0.9762
+2026-11-09 00:23:23,637 | INFO | ml_training_pipeline | Confusion Matrix:
+[[41  1]
+ [ 1 71]]
+2026-11-09 00:23:23,638 | INFO | ml_training_pipeline | Saving model and scaler...
+2026-11-09 00:23:23,642 | INFO | ml_training_pipeline | Model saved to: C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\03-ML-Training-Pipeline\artifacts\model.joblib
+2026-11-09 00:23:23,642 | INFO | ml_training_pipeline | Scaler saved to: C:\Users\Asus\AI-Engineering\HOME\Projects\Real-World-AI-Engineering\03-ML-Training-Pipeline\artifacts\scaler.joblib
+2026-11-09 00:23:23,642 | INFO | ml_training_pipeline | ML Training Pipeline completed successfully.
